@@ -31,7 +31,7 @@
   <meta name="twitter:site" content="@nonchopper" />
   <meta name="twitter:image" content="https://nonchopper9852.github.io/Nonchopperofficial/yokogao.png" />
 
-  <!-- 構造化データ（JSON-LD：同一人物紐づけ + 連作シリーズ ItemList 全6シリーズ） -->
+  <!-- 構造化データ（JSON-LD：同一人物紐づけ + 連作シリーズ ItemList 全4シリーズ） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,7 +118,7 @@
         "@id": "https://nonchopper9852.github.io/Nonchopperofficial/#series-works",
         "name": "Nonchopper Narrative Art Series / 連作シリーズ一覧",
         "description": "Multi-part narrative digital art series by Nonchopper unfolding from left to right.",
-        "numberOfItems": 6,
+        "numberOfItems": 4,
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
@@ -148,25 +148,9 @@
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "SERIES 04: 色の無い世界 / World Without Color",
-            "description": "5-part monochrome series: 色が抜け落ちた世界。それでも、光だけは残った。月に惹かれ、冬の夜を越え、光を奪い合う。——飛び立つ先は、まだ決まっていない。",
-            "image": "https://nonchopper9852.github.io/Nonchopperofficial/irono.png",
-            "url": "https://nonchopper9852.github.io/Nonchopperofficial/#works"
-          },
-          {
-            "@type": "ListItem",
-            "position": 5,
-            "name": "SERIES 05: 月に惹かれ、冬の夜を越え、光を奪い合う。",
-            "description": "月に惹かれ、冬の夜を越え、光を奪い合う。",
-            "image": "https://nonchopper9852.github.io/Nonchopperofficial/fuyu_yoru_1.png",
-            "url": "https://nonchopper9852.github.io/Nonchopperofficial/#works"
-          },
-          {
-            "@type": "ListItem",
-            "position": 6,
-            "name": "SERIES 06: ——飛び立つ先は、まだ決まっていない。",
-            "description": "——飛び立つ先は、まだ決まっていない。",
-            "image": "https://nonchopper9852.github.io/Nonchopperofficial/tobitatsu_1.png",
+            "name": "SERIES 04: 幻影都市 / Phantom City",
+            "description": "地図にもない街を僕らは探し続ける。手が届かない...それでも探し続ける",
+            "image": "https://nonchopper9852.github.io/Nonchopperofficial/tj3.png",
             "url": "https://nonchopper9852.github.io/Nonchopperofficial/#works"
           }
         ]
@@ -462,7 +446,7 @@
       letter-spacing: 0.05em;
     }
 
-    /* SERIES WORKS（3列×2段 全6シリーズ） */
+    /* SERIES WORKS（2列×2段 全4シリーズ） */
     .works-intro {
       text-align: center;
       font-size: 0.86rem;
@@ -472,16 +456,10 @@
     }
     .series-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.6rem;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.8rem;
     }
-    @media (max-width: 860px) {
-      .series-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 1.2rem;
-      }
-    }
-    @media (max-width: 560px) {
+    @media (max-width: 640px) {
       .series-grid {
         grid-template-columns: 1fr;
         gap: 1.3rem;
@@ -536,7 +514,7 @@
       backdrop-filter: blur(6px);
     }
     .series-card-body {
-      padding: 1.35rem 1.3rem 1.5rem;
+      padding: 1.45rem 1.4rem 1.6rem;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -549,19 +527,19 @@
       color: var(--accent-cyan);
     }
     .series-card-title {
-      font-size: 1.08rem;
+      font-size: 1.12rem;
       font-weight: 500;
       color: var(--text-main);
       letter-spacing: 0.04em;
       line-height: 1.45;
     }
     .series-card-title .en-sub {
-      font-size: 0.8rem;
+      font-size: 0.82rem;
       color: #c7d2fe;
       margin-top: 0.15rem;
     }
     .series-card-desc {
-      font-size: 0.84rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
       font-weight: 300;
       line-height: 1.65;
@@ -871,7 +849,7 @@
     }
     .ex-item {
       display: grid;
-      grid-template-columns: 165px 1fr;
+      grid-template-columns: 205px 1fr;
       gap: 0.5rem 1.2rem;
       padding: 1rem 1.2rem;
       background: rgba(5, 7, 14, 0.55);
@@ -908,6 +886,12 @@
       color: var(--accent-cyan);
       letter-spacing: 0.04em;
       font-weight: 400;
+    }
+    .ex-date-note {
+      display: block;
+      font-size: 0.72rem;
+      color: #94a3b8;
+      margin-top: 0.15rem;
     }
     .ex-title {
       font-size: 0.95rem;
@@ -1070,14 +1054,13 @@
   </section>
 
   <section id="works">
-    <h2>SERIES WORKS<span data-ja="連作シリーズ一覧（3列×2段）/ Narrative Art Series" data-en="Narrative Art Series / 連作シリーズ一覧">連作シリーズ一覧（3列×2段）/ Narrative Art Series</span></h2>
+    <h2>SERIES WORKS<span data-ja="連作シリーズ一覧 / Narrative Art Series" data-en="Narrative Art Series / 連作シリーズ一覧">連作シリーズ一覧 / Narrative Art Series</span></h2>
     <p class="works-intro">
       <span data-ja="各シリーズをクリックすると、左から右へと連なる全作品の物語が開きます。" data-en="Click any series card to open the full sequence unfolding from left to right.">各シリーズをクリックすると、左から右へと連なる全作品の物語が開きます。</span>
       <span class="en-sub">Click any series card to open the full sequence unfolding from left to right.</span>
     </p>
 
     <div class="series-grid">
-      <!-- 1段目：SERIES 01〜03 -->
       <article class="series-card" onclick="openSeries('series-1')">
         <div class="series-cover">
           <img src="innocence.png" alt="innocence? → adult?">
@@ -1135,59 +1118,20 @@
         </div>
       </article>
 
-      <!-- 2段目：SERIES 04〜06 -->
       <article class="series-card" onclick="openSeries('series-4')">
         <div class="series-cover">
-          <img src="irono.png" alt="色の無い世界">
-          <span class="series-count-badge">5 WORKS</span>
+          <img src="tj3.png" alt="幻影都市">
+          <span class="series-count-badge">6 WORKS</span>
         </div>
         <div class="series-card-body">
           <div class="series-card-num">SERIES 04</div>
           <h3 class="series-card-title">
-            <span data-ja="色の無い世界" data-en="World Without Color">色の無い世界</span>
-            <span class="en-sub">World Without Color</span>
+            <span data-ja="幻影都市" data-en="Phantom City">幻影都市</span>
+            <span class="en-sub">Phantom City</span>
           </h3>
           <p class="series-card-desc">
-            <span data-ja="色が抜け落ちた世界。それでも、光だけは残った。月に惹かれ、冬の夜を越え、光を奪い合う。——飛び立つ先は、まだ決まっていない。" data-en="A world drained of color. Yet, light alone remained. Drawn to the moon, crossing winter nights, vying for light. ——Where to take flight is not yet decided.">色が抜け落ちた世界。それでも、光だけは残った。月に惹かれ、冬の夜を越え、光を奪い合う。——飛び立つ先は、まだ決まっていない。</span>
-            <span class="en-sub">A world drained of color. Yet, light alone remained. Drawn to the moon, crossing winter nights, vying for light. ——Where to take flight is not yet decided.</span>
-          </p>
-          <div class="series-card-cta" data-ja="READ SERIES &rarr;" data-en="READ SERIES &rarr;">READ SERIES &rarr;</div>
-        </div>
-      </article>
-
-      <article class="series-card" onclick="openSeries('series-5')">
-        <div class="series-cover">
-          <img src="fuyu_yoru_1.png" alt="月に惹かれ、冬の夜を越え、光を奪い合う。">
-          <span class="series-count-badge">3 WORKS</span>
-        </div>
-        <div class="series-card-body">
-          <div class="series-card-num">SERIES 05</div>
-          <h3 class="series-card-title">
-            <span data-ja="月に惹かれ、冬の夜を越え、光を奪い合う。" data-en="Drawn to the Moon, Crossing Winter Nights, Vying for Light">月に惹かれ、冬の夜を越え、光を奪い合う。</span>
-            <span class="en-sub">Drawn to the Moon, Crossing Winter Nights, Vying for Light</span>
-          </h3>
-          <p class="series-card-desc">
-            <span data-ja="月に惹かれ、冬の夜を越え、光を奪い合う。" data-en="Drawn to the moon, crossing winter nights, and vying for light.">月に惹かれ、冬の夜を越え、光を奪い合う。</span>
-            <span class="en-sub">Drawn to the moon, crossing winter nights, and vying for light.</span>
-          </p>
-          <div class="series-card-cta" data-ja="READ SERIES &rarr;" data-en="READ SERIES &rarr;">READ SERIES &rarr;</div>
-        </div>
-      </article>
-
-      <article class="series-card" onclick="openSeries('series-6')">
-        <div class="series-cover">
-          <img src="tobitatsu_1.png" alt="——飛び立つ先は、まだ決まっていない。">
-          <span class="series-count-badge">3 WORKS</span>
-        </div>
-        <div class="series-card-body">
-          <div class="series-card-num">SERIES 06</div>
-          <h3 class="series-card-title">
-            <span data-ja="——飛び立つ先は、まだ決まっていない。" data-en="——Where to Take Flight Is Not Yet Decided.">——飛び立つ先は、まだ決まっていない。</span>
-            <span class="en-sub">——Where to Take Flight Is Not Yet Decided.</span>
-          </h3>
-          <p class="series-card-desc">
-            <span data-ja="——飛び立つ先は、まだ決まっていない。" data-en="——Where to take flight is not yet decided.">——飛び立つ先は、まだ決まっていない。</span>
-            <span class="en-sub">——Where to take flight is not yet decided.</span>
+            <span data-ja="地図にもない街を僕らは探し続ける。手が届かない...それでも探し続ける" data-en="We keep searching for a city not on any map. Out of reach... yet we keep searching.">地図にもない街を僕らは探し続ける。手が届かない...それでも探し続ける</span>
+            <span class="en-sub">We keep searching for a city not on any map. Out of reach... yet we keep searching.</span>
           </p>
           <div class="series-card-cta" data-ja="READ SERIES &rarr;" data-en="READ SERIES &rarr;">READ SERIES &rarr;</div>
         </div>
@@ -1261,63 +1205,79 @@
       <div class="ex-group-title" data-ja="UPCOMING &amp; CURRENT / 今後の予定・開催中" data-en="UPCOMING &amp; CURRENT">UPCOMING &amp; CURRENT / 今後の予定・開催中</div>
       <div class="ex-list">
         <div class="ex-item featured">
-          <div class="ex-date">2026.12</div>
+          <div class="ex-date" data-ja="2026.12.22（火）– 12.27（日）" data-en="Dec 22 (Tue) – Dec 27 (Sun), 2026">2026.12.22（火）– 12.27（日）</div>
           <div>
             <div class="ex-title">
-              <span data-ja="KIZUNA 2026 グループ展" data-en="KIZUNA 2026 Group Exhibition">KIZUNA 2026 グループ展</span>
+              <span data-ja="KIZUNA 2026" data-en="KIZUNA 2026">KIZUNA 2026</span>
               <span class="en-sub">KIZUNA 2026 Group Exhibition</span>
             </div>
-            <div class="ex-venue" data-ja="GALLERY AND LINKS 81（東京・銀座 / Ginza, Tokyo）" data-en="GALLERY AND LINKS 81 (Ginza, Tokyo)">GALLERY AND LINKS 81（東京・銀座 / Ginza, Tokyo）</div>
+            <div class="ex-work"><span class="ex-badge" data-ja="出展作品 / Work" data-en="Work">出展作品 / Work</span><span data-ja="「ヒカリノ奪い合い」" data-en="&quot;Vying for Light&quot;">「ヒカリノ奪い合い」</span></div>
+            <div class="ex-venue" data-ja="AND LINKS 81（銀座 / Ginza, Tokyo）" data-en="GALLERY AND LINKS 81 (Ginza, Tokyo)">AND LINKS 81（銀座 / Ginza, Tokyo）</div>
           </div>
         </div>
         <div class="ex-item">
-          <div class="ex-date">2027.01</div>
+          <div class="ex-date" data-ja="2027.1.7（木）– 1.12（火）" data-en="Jan 7 (Thu) – Jan 12 (Tue), 2027">2027.1.7（木）– 1.12（火）</div>
           <div>
             <div class="ex-title">
-              <span data-ja="intersection 1010#24" data-en="intersection 1010#24">intersection 1010#24</span>
-              <span class="en-sub">intersection 1010#24</span>
-            </div>
-            <div class="ex-venue" data-ja="栄多目的ギャラリー1010（愛知・名古屋 / Sakae, Nagoya）" data-en="Sakae Multipurpose Gallery 1010 (Sakae, Nagoya)">栄多目的ギャラリー1010（愛知・名古屋 / Sakae, Nagoya）</div>
-          </div>
-        </div>
-        <div class="ex-item">
-          <div class="ex-date">2027.01</div>
-          <div>
-            <div class="ex-title">
-              <span data-ja="モノクローム展2027" data-en="Monochrome Exhibition 2027">モノクローム展2027</span>
+              <span data-ja="MONOCHROME" data-en="MONOCHROME">MONOCHROME</span>
               <span class="en-sub">Monochrome Exhibition 2027</span>
             </div>
-            <div class="ex-venue" data-ja="Gallery Kunitachi（東京・国立 / Kunitachi, Tokyo）" data-en="Gallery Kunitachi (Kunitachi, Tokyo)">Gallery Kunitachi（東京・国立 / Kunitachi, Tokyo）</div>
+            <div class="ex-work"><span class="ex-badge" data-ja="出展作品 / Work" data-en="Work">出展作品 / Work</span><span data-ja="「惹かれ合い」" data-en="&quot;Mutual Attraction&quot;">「惹かれ合い」</span></div>
+            <div class="ex-venue" data-ja="Gallery Kunitachi（国立 / Kunitachi, Tokyo）" data-en="Gallery Kunitachi (Kunitachi, Tokyo)">Gallery Kunitachi（国立 / Kunitachi, Tokyo）</div>
           </div>
         </div>
         <div class="ex-item">
-          <div class="ex-date">2027.01.26 – 01.31</div>
+          <div class="ex-date">
+            <span data-ja="2027.1.10（日）– 1.24（日）" data-en="Jan 10 (Sun) – Jan 24 (Sun), 2027">2027.1.10（日）– 1.24（日）</span>
+            <span class="ex-date-note" data-ja="※1.18 休廊" data-en="*Closed Jan 18">※1.18 休廊</span>
+          </div>
           <div>
             <div class="ex-title">
-              <span data-ja="The 10th Art Collection in Kyoto" data-en="The 10th Art Collection in Kyoto">The 10th Art Collection in Kyoto</span>
-              <span class="en-sub">The 10th Art Collection in Kyoto</span>
+              <span data-ja="AQUART" data-en="AQUART">AQUART</span>
+              <span class="en-sub">AQUART Exhibition</span>
             </div>
-            <div class="ex-venue" data-ja="京町家ギャラリーちいさなおうち（京都 / Kyoto）" data-en="Kyomachiya Gallery Chiisana Ouchi (Kyoto)">京町家ギャラリーちいさなおうち（京都 / Kyoto）</div>
+            <div class="ex-venue" data-ja="Gallery&amp;Cafe AQUA（和歌山 / Wakayama）" data-en="Gallery &amp; Cafe AQUA (Wakayama)">Gallery&amp;Cafe AQUA（和歌山 / Wakayama）</div>
           </div>
         </div>
         <div class="ex-item">
-          <div class="ex-date">2027.02</div>
+          <div class="ex-date" data-ja="2027.1.16（土）– 1.25（月）" data-en="Jan 16 (Sat) – Jan 25 (Mon), 2027">2027.1.16（土）– 1.25（月）</div>
           <div>
             <div class="ex-title">
-              <span data-ja="みんなのアート展 in 神楽坂" data-en="Everyone's Art Exhibition in Kagurazaka">みんなのアート展 in 神楽坂</span>
-              <span class="en-sub">Everyone's Art Exhibition in Kagurazaka</span>
+              <span data-ja="アトリエブラック公募作品展（公開審査）" data-en="Atelier Black Open Call Exhibition (Public Jury)">アトリエブラック公募作品展（公開審査）</span>
+              <span class="en-sub">Atelier Black Open Call Exhibition (Public Jury)</span>
             </div>
-            <div class="ex-venue" data-ja="神楽坂アートスペースK（東京・新宿 / Kagurazaka, Tokyo）" data-en="Kagurazaka Art Space K (Kagurazaka, Tokyo)">神楽坂アートスペースK（東京・新宿 / Kagurazaka, Tokyo）</div>
+            <div class="ex-venue" data-ja="ブラック画材（広島 / Hiroshima）" data-en="Black Art Supplies (Hiroshima)">ブラック画材（広島 / Hiroshima）</div>
           </div>
         </div>
         <div class="ex-item">
-          <div class="ex-date">2027 UPCOMING</div>
+          <div class="ex-date" data-ja="2027.2.13（土）– 2.14（日）" data-en="Feb 13 (Sat) – Feb 14 (Sun), 2027">2027.2.13（土）– 2.14（日）</div>
           <div>
             <div class="ex-title">
-              <span data-ja="Shibuya Art Museum vol.7 / Independent Tokyo 2027" data-en="Shibuya Art Museum vol.7 / Independent Tokyo 2027">Shibuya Art Museum vol.7 / Independent Tokyo 2027</span>
-              <span class="en-sub">Shibuya Art Museum vol.7 / Independent Tokyo 2027</span>
+              <span data-ja="デジ絵 vol.3" data-en="Digital Art Exhibition vol.3">デジ絵 vol.3</span>
+              <span class="en-sub">Digital Art Exhibition vol.3</span>
             </div>
-            <div class="ex-venue" data-ja="SHIBUYA SACS / Independent Tokyo 2027（東京 / Tokyo）" data-en="SHIBUYA SACS / Independent Tokyo 2027 (Tokyo)">SHIBUYA SACS / Independent Tokyo 2027（東京 / Tokyo）</div>
+            <div class="ex-venue" data-ja="SHIBUYA SACS（渋谷 / Shibuya, Tokyo）" data-en="SHIBUYA SACS (Shibuya, Tokyo)">SHIBUYA SACS（渋谷 / Shibuya, Tokyo）</div>
+          </div>
+        </div>
+        <div class="ex-item">
+          <div class="ex-date" data-ja="2027.2.27（土）– 2.28（日）" data-en="Feb 27 (Sat) – Feb 28 (Sun), 2027">2027.2.27（土）– 2.28（日）</div>
+          <div>
+            <div class="ex-title">
+              <span data-ja="Shibuya Art Museum vol.7" data-en="Shibuya Art Museum vol.7">Shibuya Art Museum vol.7</span>
+              <span class="en-sub">Shibuya Art Museum vol.7</span>
+            </div>
+            <div class="ex-venue" data-ja="SHIBUYA SACS（渋谷 / Shibuya, Tokyo）" data-en="SHIBUYA SACS (Shibuya, Tokyo)">SHIBUYA SACS（渋谷 / Shibuya, Tokyo）</div>
+          </div>
+        </div>
+        <div class="ex-item">
+          <div class="ex-date" data-ja="2027.3.13（土）– 3.14（日）" data-en="Mar 13 (Sat) – Mar 14 (Sun), 2027">2027.3.13（土）– 3.14（日）</div>
+          <div>
+            <div class="ex-title">
+              <span data-ja="余白のアートフェア3" data-en="Yohaku Art Fair 3">余白のアートフェア3</span>
+              <span class="en-sub">Yohaku Art Fair 3</span>
+            </div>
+            <div class="ex-work"><span class="ex-badge" data-ja="ブース出展 / Booth" data-en="Booth">ブース出展 / Booth</span></div>
+            <div class="ex-venue" data-ja="二ツ沼総合公園体育館（広野・福島 / Futatsunuma General Park Gymnasium, Hirono, Fukushima）" data-en="Futatsunuma General Park Gymnasium (Hirono, Fukushima)">二ツ沼総合公園体育館（広野・福島 / Futatsunuma General Park Gymnasium, Hirono, Fukushima）</div>
           </div>
         </div>
       </div>
@@ -1469,41 +1429,18 @@
         ]
       },
       'series-4': {
-        label: 'SERIES 04 / 5 WORKS',
-        titleJa: '色の無い世界 / World Without Color',
-        titleEn: 'World Without Color',
-        conceptJa: '色が抜け落ちた世界。それでも、光だけは残った。月に惹かれ、冬の夜を越え、光を奪い合う。——飛び立つ先は、まだ決まっていない。 / A world drained of color. Yet, light alone remained. Drawn to the moon, crossing winter nights, vying for light. ——Where to take flight is not yet decided.',
-        conceptEn: 'A world drained of color. Yet, light alone remained. Drawn to the moon, crossing winter nights, vying for light. ——Where to take flight is not yet decided.',
+        label: 'SERIES 04 / 6 WORKS',
+        titleJa: '幻影都市 / Phantom City',
+        titleEn: 'Phantom City',
+        conceptJa: '地図にもない街を僕らは探し続ける。手が届かない...それでも探し続ける',
+        conceptEn: 'We keep searching for a city not on any map. Out of reach... yet we keep searching.',
         items: [
-          { num: '01', img: 'irono.png', nameJa: '色の無い世界 01', nameEn: 'World Without Color 01', subJa: '色が抜け落ちた世界。 / A world drained of color.', subEn: 'A world drained of color.' },
-          { num: '02', img: 'mtuki.mono.png', nameJa: '色の無い世界 02', nameEn: 'World Without Color 02', subJa: 'それでも、光だけは残った。 / Yet, light alone remained.', subEn: 'Yet, light alone remained.' },
-          { num: '03', img: 'tobitatu.png', nameJa: '色の無い世界 03', nameEn: 'World Without Color 03', subJa: '月に惹かれ / Drawn to the moon', subEn: 'Drawn to the moon' },
-          { num: '04', img: 'zantuki.png', nameJa: '色の無い世界 04', nameEn: 'World Without Color 04', subJa: '冬の夜を越え、光を奪い合う。 / Crossing winter nights, vying for light.', subEn: 'Crossing winter nights, vying for light.' },
-          { num: '05', img: 'fuyuya.png', nameJa: '色の無い世界 05', nameEn: 'World Without Color 05', subJa: '——飛び立つ先は、まだ決まっていない。 / ——Where to take flight is not yet decided.', subEn: '——Where to take flight is not yet decided.' }
-        ]
-      },
-      'series-5': {
-        label: 'SERIES 05 / 3 WORKS',
-        titleJa: '月に惹かれ、冬の夜を越え、光を奪い合う。',
-        titleEn: 'Drawn to the Moon, Crossing Winter Nights, Vying for Light',
-        conceptJa: '月に惹かれ、冬の夜を越え、光を奪い合う。',
-        conceptEn: 'Drawn to the moon, crossing winter nights, and vying for light.',
-        items: [
-          { num: '01', img: 'fuyu_yoru_1.png', nameJa: '月に惹かれ', nameEn: 'Drawn to the Moon', subJa: '月への引力', subEn: 'Pull Toward the Moon' },
-          { num: '02', img: 'fuyu_yoru_2.png', nameJa: '冬の夜を越え', nameEn: 'Crossing Winter Nights', subJa: '冷たい夜の向こうへ', subEn: 'Beyond the Cold Night' },
-          { num: '03', img: 'fuyu_yoru_3.png', nameJa: '光を奪い合う。', nameEn: 'Vying for Light.', subJa: '光を求める瞬間', subEn: 'Reaching for the Light' }
-        ]
-      },
-      'series-6': {
-        label: 'SERIES 06 / 3 WORKS',
-        titleJa: '——飛び立つ先は、まだ決まっていない。',
-        titleEn: '——Where to Take Flight Is Not Yet Decided.',
-        conceptJa: '——飛び立つ先は、まだ決まっていない。',
-        conceptEn: '——Where to take flight is not yet decided.',
-        items: [
-          { num: '01', img: 'tobitatsu_1.png', nameJa: '飛び立つ前夜 01', nameEn: 'Before Taking Flight 01', subJa: '飛び立つ先は、まだ決まっていない。', subEn: 'Where to take flight is not yet decided.' },
-          { num: '02', img: 'tobitatsu_2.png', nameJa: '飛び立つ前夜 02', nameEn: 'Before Taking Flight 02', subJa: '揺れる境界線', subEn: 'Shifting Threshold' },
-          { num: '03', img: 'tobitatsu_3.png', nameJa: '飛び立つ前夜 03', nameEn: 'Before Taking Flight 03', subJa: '未定の空へ', subEn: 'Toward an Undecided Sky' }
+          { num: '01', img: 'tj3.png', nameJa: '蜃気楼', nameEn: 'Mirage', subJa: '地図にもない街を僕らは探し続ける。', subEn: 'Searching for a city not on any map.' },
+          { num: '02', img: 'irono.png', nameJa: '幻影都市 02', nameEn: 'Phantom City 02', subJa: '手が届かない...', subEn: 'Out of reach...' },
+          { num: '03', img: 'mtuki.mono.png', nameJa: '幻影都市 03', nameEn: 'Phantom City 03', subJa: 'それでも探し続ける', subEn: 'Yet we keep searching' },
+          { num: '04', img: 'tobitatu.png', nameJa: '幻影都市 04', nameEn: 'Phantom City 04', subJa: '夜空の境界', subEn: 'Threshold of the Night Sky' },
+          { num: '05', img: 'zantuki.png', nameJa: '幻影都市 05', nameEn: 'Phantom City 05', subJa: '残された光', subEn: 'Remaining Light' },
+          { num: '06', img: 'fuyuya.png', nameJa: '幻影都市 06', nameEn: 'Phantom City 06', subJa: 'まだ見ぬ街へ', subEn: 'Toward an Unseen City' }
         ]
       }
     };
