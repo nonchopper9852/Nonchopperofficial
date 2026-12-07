@@ -31,7 +31,7 @@
   <meta name="twitter:site" content="@nonchopper" />
   <meta name="twitter:image" content="https://nonchopper9852.github.io/Nonchopperofficial/yokogao.png" />
 
-  <!-- 構造化データ（JSON-LD：同一人物紐づけ + 連作シリーズ ItemList 全4シリーズ） -->
+  <!-- 構造化データ（JSON-LD：同一人物紐づけ + 連作シリーズ ItemList 全5シリーズ） -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,7 +118,7 @@
         "@id": "https://nonchopper9852.github.io/Nonchopperofficial/#series-works",
         "name": "Nonchopper Narrative Art Series / 連作シリーズ一覧",
         "description": "Multi-part narrative digital art series by Nonchopper unfolding from left to right.",
-        "numberOfItems": 4,
+        "numberOfItems": 5,
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "itemListElement": [
           {
@@ -151,6 +151,14 @@
             "name": "SERIES 04: 幻影都市 / Phantom City",
             "description": "地図にもない街を僕らは探し続ける。手が届かない...それでも探し続ける",
             "image": "https://nonchopper9852.github.io/Nonchopperofficial/tj3.png",
+            "url": "https://nonchopper9852.github.io/Nonchopperofficial/#works"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "SERIES 05: 心情 / Inner Emotion",
+            "description": "心の奥に揺れる感情や涙の記憶を辿る連作シリーズ。",
+            "image": "https://nonchopper9852.github.io/Nonchopperofficial/yokogao.png",
             "url": "https://nonchopper9852.github.io/Nonchopperofficial/#works"
           }
         ]
@@ -446,7 +454,7 @@
       letter-spacing: 0.05em;
     }
 
-    /* SERIES WORKS（2列×2段 全4シリーズ） */
+    /* SERIES WORKS */
     .works-intro {
       text-align: center;
       font-size: 0.86rem;
@@ -1136,6 +1144,25 @@
           <div class="series-card-cta" data-ja="READ SERIES &rarr;" data-en="READ SERIES &rarr;">READ SERIES &rarr;</div>
         </div>
       </article>
+
+      <article class="series-card" onclick="openSeries('series-5')">
+        <div class="series-cover">
+          <img src="yokogao.png" alt="横顔‐涙はいつか‐ / 心情">
+          <span class="series-count-badge">5 WORKS</span>
+        </div>
+        <div class="series-card-body">
+          <div class="series-card-num">SERIES 05</div>
+          <h3 class="series-card-title">
+            <span data-ja="心情" data-en="Inner Emotion">心情</span>
+            <span class="en-sub">Inner Emotion — 横顔‐涙はいつか‐</span>
+          </h3>
+          <p class="series-card-desc">
+            <span data-ja="心の奥に揺れる感情や涙の記憶を辿る連作シリーズ。" data-en="A narrative series tracing inner emotions and memories of tears.">心の奥に揺れる感情や涙の記憶を辿る連作シリーズ。</span>
+            <span class="en-sub">A narrative series tracing inner emotions and memories of tears.</span>
+          </p>
+          <div class="series-card-cta" data-ja="READ SERIES &rarr;" data-en="READ SERIES &rarr;">READ SERIES &rarr;</div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -1441,6 +1468,20 @@
           { num: '04', img: 'machi3.png', nameJa: '理想郷', nameEn: 'Utopia', subJa: 'Utopia', subEn: 'Utopia' },
           { num: '05', img: 'machi5.png', nameJa: '摩天楼', nameEn: 'Skyscrapers', subJa: 'Skyscrapers', subEn: 'Skyscrapers' },
           { num: '06', img: 'machi6.png', nameJa: '雨が結ぶ街', nameEn: 'City Connected by Rain', subJa: 'City Connected by Rain', subEn: 'City Connected by Rain' }
+        ]
+      },
+      'series-5': {
+        label: 'SERIES 05 / 5 WORKS',
+        titleJa: '心情 / Inner Emotion',
+        titleEn: 'Inner Emotion',
+        conceptJa: '心の奥に揺れる感情や涙の記憶を辿る連作シリーズ。 / A narrative series tracing inner emotions and memories of tears.',
+        conceptEn: 'A narrative series tracing inner emotions and memories of tears.',
+        items: [
+          { num: '01', img: 'sn01.png', nameJa: '淡粧', nameEn: 'Light Makeup', subJa: 'Light Makeup', subEn: 'Light Makeup' },
+          { num: '02', img: 'sn04.png', nameJa: '月下美人', nameEn: 'Queen of the Night', subJa: 'Queen of the Night', subEn: 'Queen of the Night' },
+          { num: '03', img: 'yokogao.png', nameJa: '横顔‐涙はいつか‐', nameEn: 'Profile - Tears Will Someday...', subJa: '横顔‐涙はいつか‐', subEn: 'Profile - Tears Will Someday...' },
+          { num: '04', img: 'sn02.png', nameJa: '二面性', nameEn: 'Duality', subJa: 'Duality', subEn: 'Duality' },
+          { num: '05', img: 'sn03.png', nameJa: '見上げる', nameEn: 'Looking Up', subJa: 'Looking Up', subEn: 'Looking Up' }
         ]
       }
     };
